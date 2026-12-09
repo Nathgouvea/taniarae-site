@@ -1,6 +1,6 @@
 # taniarae-site (production)
 
-This repo is the **live website** at https://[DOMAIN]/.
+This repo is the **live website** at https://taniarae.com/.
 
 **Do not edit files here.** All changes are made in the staging repo
 (`taniarae-site-staging`), reviewed on the staging URL, and then copied here by
